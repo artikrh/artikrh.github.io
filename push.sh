@@ -9,6 +9,7 @@ then
 	echo "[*] No commit message was entered!"
 else
 	bundle install --quiet
+	bundle update
 	bundle exec jekyll build
 	git add .
 	git commit -m "$input"
